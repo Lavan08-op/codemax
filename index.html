@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Defensive security and incident response learning dashboard">
+  <title>Security Operations Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand"><span class="brand-mark">S</span><div><strong>SECURITY OPERATIONS</strong><small>Defensive Security & Incident Response</small></div></div>
+    <div class="top-meta"><span class="status-dot"></span> Training environment <span class="date">04 Dec 2026</span></div>
+  </header>
+  <main class="container">
+    <section class="intro">
+      <div><p class="eyebrow">SECURITY MONITORING OVERVIEW</p><h1>Incident Monitoring Dashboard</h1><p class="sub">A sample view of security events, alerts, and investigation status.</p></div>
+      <span class="demo-tag">SIMULATED DATA</span>
+    </section>
+    <section class="metrics" aria-label="Summary metrics">
+      <article class="metric"><span>Total events</span><strong id="totalEvents">06</strong><small>Sample log records</small></article>
+      <article class="metric"><span>Alerts requiring review</span><strong class="amber" id="openAlerts">02</strong><small>Needs analyst validation</small></article>
+      <article class="metric"><span>Confirmed incidents</span><strong class="green">00</strong><small>No compromise confirmed</small></article>
+      <article class="metric"><span>Systems in scope</span><strong>03</strong><small>Fictional training assets</small></article>
+    </section>
+    <section class="panel">
+      <div class="panel-head"><div><h2>Event timeline</h2><p>Correlated sample activity · All times UTC</p></div><label class="filter-label">Filter <select id="severityFilter"><option value="all">All events</option><option value="high">High</option><option value="medium">Medium</option><option value="info">Informational</option></select></label></div>
+      <div class="table-wrap"><table><thead><tr><th>Time (UTC)</th><th>Source</th><th>Event</th><th>Severity</th><th>Status</th></tr></thead><tbody id="eventRows"></tbody></table></div>
+      <p class="footnote">Training data only. The source address 192.0.2.45 is reserved for documentation examples.</p>
+    </section>
+    <section class="grid-two">
+      <article class="panel"><div class="panel-head"><div><h2>Incident summary</h2><p>Case IR-2026-004</p></div><span class="pill medium">Medium · provisional</span></div>
+        <p class="summary">Repeated failed sign-ins to <b>user01</b> were followed by a successful login and a denied attempt to access a restricted administrative share.</p>
+        <div class="callout"><b>Assessment</b><p>Suspicious activity warrants validation. The sample records do not confirm account compromise or successful access to restricted data.</p></div>
+      </article>
+      <article class="panel"><div class="panel-head"><div><h2>Response workflow</h2><p>Recommended analyst sequence</p></div></div>
+        <ol class="workflow"><li><b>Validate</b><span>Confirm the sign-in with the account owner using a trusted channel.</span></li><li><b>Investigate</b><span>Review MFA, VPN, endpoint, and file-server logs.</span></li><li><b>Contain</b><span>Restrict the account if unauthorized activity is confirmed or strongly suspected.</span></li><li><b>Recover</b><span>Reset credentials, verify MFA, and monitor after restoration.</span></li></ol>
+      </article>
+    </section>
+    <section class="panel controls">
+      <div class="panel-head"><div><h2>Defensive controls</h2><p>Core layers used to reduce security risk</p></div></div>
+      <div class="control-list"><div><span class="control-icon">⌁</span><b>Endpoint security</b><small>EDR, patching, device protection</small></div><div><span class="control-icon">▤</span><b>Firewall & ACLs</b><small>Traffic filtering, least privilege</small></div><div><span class="control-icon">◎</span><b>SIEM monitoring</b><small>Centralized logs, event correlation</small></div><div><span class="control-icon">✓</span><b>Identity security</b><small>MFA, access reviews, session controls</small></div></div>
+    </section>
+    <footer>Prepared by <b>Lavanya saini</b> · 4 December 2026 <span>This dashboard is a static educational demonstration, not a live SIEM.</span></footer>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
